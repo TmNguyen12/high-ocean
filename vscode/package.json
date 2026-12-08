@@ -2,12 +2,12 @@
   "name": "high-ocean-theme",
   "displayName": "High Ocean",
   "description": "A deep ocean dark theme with soft clay, sage, sand, sky, lilac and teal accents.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "TmNguyen12",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/TmNguyen12/high-ocean"
+    "url": "https://github.com/TmNguyen12/high-ocean-theme"
   },
   "engines": {
     "vscode": "^1.70.0"
