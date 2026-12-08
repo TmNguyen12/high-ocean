@@ -1,0 +1,29 @@
+# High Ocean Earth: a muted ocean blue (#3D566A)
+# with Canva's matching palette: Ocean, Plum #683D6A, Coyote #6A513D, Forest #3F6A3D.
+# Every text color is a tint from that palette and reads at 4:1 or better on the background.
+background = #3d566a
+foreground = #edeff0
+cursor-color = #edeff0
+cursor-text = #3d566a
+selection-background = #577994
+selection-foreground = #edeff0
+
+# black (ocean dark), red (clay), green (forest), yellow (coyote sand),
+# blue (ocean light), magenta (plum), cyan (turquoise), white (fog)
+palette = 0=#223340
+palette = 1=#f6b8a8
+palette = 2=#8be087
+palette = 3=#dcb79b
+palette = 4=#b9d1e5
+palette = 5=#e2bde3
+palette = 6=#a8e3dc
+palette = 7=#c2c9cc
+# bright versions; 8 is the dim text color
+palette = 8=#a1bfd8
+palette = 9=#fad0c5
+palette = 10=#ddf8da
+palette = 11=#f1e4d9
+palette = 12=#d7e4ee
+palette = 13=#ecd5ed
+palette = 14=#cdefea
+palette = 15=#f7f8f9

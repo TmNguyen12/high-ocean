@@ -1,0 +1,30 @@
+# High Ocean Tide: a muted ocean blue (#3D566A) with Canva's cool palette:
+# Ocean, Indigo #3D3F6A, Teal #3D6A68. Text colors are tints from it; red, green and
+# yellow are cool-leaning so they still read as warnings, success and highlights.
+# Every text color reads at 4:1 or better on the background.
+background = #3d566a
+foreground = #fafafc
+cursor-color = #fafafc
+cursor-text = #3d566a
+selection-background = #5f6299
+selection-foreground = #fafafc
+
+# black (ocean dark), red (clay), green (mint), yellow (pale sand),
+# blue (ocean light), magenta (indigo), cyan (teal), white (indigo fog)
+palette = 0=#223340
+palette = 1=#f6b8a8
+palette = 2=#a6e8c4
+palette = 3=#e9d7a6
+palette = 4=#b9d1e5
+palette = 5=#c9c3f0
+palette = 6=#85ddd9
+palette = 7=#d0d2e1
+# bright versions; 8 is the dim text color
+palette = 8=#a1bfd8
+palette = 9=#fad0c5
+palette = 10=#c8f3dc
+palette = 11=#f3e7c6
+palette = 12=#d7e4ee
+palette = 13=#d8d4f5
+palette = 14=#dafaf8
+palette = 15=#fafafc
