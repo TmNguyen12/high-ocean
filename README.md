@@ -73,7 +73,19 @@ Both use a lighter mid-ocean background (`#3d566a`).
 node build.mjs
 ```
 
-It writes `iterm/High Ocean.itermcolors`, `vscode/themes/high-ocean-color-theme.json` and `preview.svg`. It needs Node 18 or newer and no packages.
+It writes `iterm/High Ocean.itermcolors`, `yaml/High Ocean.yml` (the format [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) takes), `vscode/themes/high-ocean-color-theme.json` and `preview.svg`. It needs Node 18 or newer and no packages.
+
+`preview.png` is the same image for the VS Code Marketplace, which doesn't allow SVG. Regenerate it from `preview.svg` on macOS:
+
+```sh
+qlmanage -t -s 1600 -o /tmp preview.svg && sips --cropOffset 1 1 -c 716 1600 /tmp/preview.svg.png --out preview.png
+```
+
+To package the VS Code extension:
+
+```sh
+cd vscode && npx @vscode/vsce@4.1.1 package
+```
 
 ## License
 
