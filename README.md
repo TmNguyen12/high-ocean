@@ -6,6 +6,7 @@ A dark theme on a deep ocean blue, with soft clay, sage, sand, sky, lilac and te
 
 - Every text color reads at 5:1 contrast or better on the background.
 - One palette for the terminal and the editor, so they match side by side.
+- Pairs well with [Maple Mono](https://github.com/subframe7536/maple-font), a rounded, easy-to-read coding font (`brew install --cask font-maple-mono-nf`, then `font-family = Maple Mono NF`).
 
 ## Colors
 
