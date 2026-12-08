@@ -50,7 +50,7 @@ ${iterm.map(([k, hex]) => `\t<key>${k}</key>\n${plistColor(hex)}`).join("\n")}
 // built-in themes come from.
 mkdirSync(new URL("./yaml/", import.meta.url), { recursive: true });
 writeFileSync(new URL("./yaml/High Ocean.yml", import.meta.url), `name: "High Ocean"
-author: "TmNguyen12 (https://github.com/TmNguyen12/high-ocean)"
+author: "TmNguyen12 (https://github.com/TmNguyen12/high-ocean-theme)"
 variant: "dark"
 
 ${p.slice(0, 8).map((hex, i) => `color_${String(i + 1).padStart(2, "0")}: "${hex}"`).join("\n")}
