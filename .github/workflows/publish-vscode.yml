@@ -1,0 +1,24 @@
+# Publishes the VS Code extension to the Marketplace with Trusted Publishing (OIDC),
+# so no access token is stored anywhere. The publisher's Trusted Publishing policy
+# must name this repo and this file: publish-vscode.yml.
+name: Publish VS Code extension
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: vscode
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npx --yes @vscode/vsce@4.1.1 publish --oidc

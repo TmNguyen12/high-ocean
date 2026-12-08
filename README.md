@@ -87,6 +87,8 @@ To package the VS Code extension:
 cd vscode && npx @vscode/vsce@4.1.1 package
 ```
 
+To publish it, run the **Publish VS Code extension** workflow from the Actions tab. It uses the Marketplace's Trusted Publishing, so it needs no token. Raise `version` in `vscode/package.json` first; the Marketplace rejects a version it already has.
+
 ## License
 
 [MIT](LICENSE)
