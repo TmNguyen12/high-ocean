@@ -1,5 +1,6 @@
 // Generates every format from ghostty/High Ocean, so the themes never drift:
-//   iterm/High Ocean.itermcolors, vscode/themes/high-ocean-color-theme.json, preview.svg
+//   iterm/High Ocean.itermcolors, yaml/High Ocean.yml,
+//   vscode/themes/high-ocean-color-theme.json, preview.svg
 // Run: node build.mjs
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
@@ -43,6 +44,25 @@ writeFileSync(new URL("./iterm/High Ocean.itermcolors", import.meta.url), `<?xml
 ${iterm.map(([k, hex]) => `\t<key>${k}</key>\n${plistColor(hex)}`).join("\n")}
 </dict>
 </plist>
+`);
+
+// YAML source for iTerm2-Color-Schemes (yaml/High Ocean.yml there), which Ghostty's
+// built-in themes come from.
+mkdirSync(new URL("./yaml/", import.meta.url), { recursive: true });
+writeFileSync(new URL("./yaml/High Ocean.yml", import.meta.url), `name: "High Ocean"
+author: "TmNguyen12 (https://github.com/TmNguyen12/high-ocean)"
+variant: "dark"
+
+${p.slice(0, 8).map((hex, i) => `color_${String(i + 1).padStart(2, "0")}: "${hex}"`).join("\n")}
+
+${p.slice(8).map((hex, i) => `color_${String(i + 9).padStart(2, "0")}: "${hex}"`).join("\n")}
+
+background: "${t.background}"
+foreground: "${t.foreground}"
+cursor: "${t["cursor-color"]}"
+cursor_text: "${t["cursor-text"]}"
+selection: "${t["selection-background"]}"
+selection_text: "${t["selection-foreground"]}"
 `);
 
 // VS Code. The editor uses the same colors as the terminal: sky functions, lilac keywords,
